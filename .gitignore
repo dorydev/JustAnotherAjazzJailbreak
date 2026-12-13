@@ -1,0 +1,11 @@
+#ignored files & extensions
+hid_test_ok.txt
+*.py
+.DS_Store
+
+# Ignored folders
+.venv
+.vscode
+Official drivers
+drivers
+app
